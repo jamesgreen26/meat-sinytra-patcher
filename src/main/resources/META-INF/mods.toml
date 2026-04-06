@@ -1,0 +1,28 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "Insert License Here"
+
+[[mods]]
+modId = "meat_sinytra_patcher"
+version = "${version}"
+displayName = "Unofficial NEEPMeat Sinytra Patcher "
+authors = "G_Mungus"
+description = '''
+Mixins Making Meat Maintain Moderate Manageability Missing Fabric Loader but not Missing Sinytra Connector
+'''
+#logoFile = ""
+
+[[dependencies.meat_sinytra_patcher]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.meat_sinytra_patcher]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
